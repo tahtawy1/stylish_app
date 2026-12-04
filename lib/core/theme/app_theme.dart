@@ -28,11 +28,11 @@ class AppTheme {
         surface: AppColors.white,
         onSurface: AppColors.grey1,
         onSurfaceVariant: AppColors.grey5,
-        surfaceContainer: AppColors.grey1,
+        surfaceContainer: AppColors.white,
 
         // Utility
         outline: AppColors.grey9,
-        shadow: AppColors.white.withValues(alpha: 75),
+        shadow: AppColors.grey1.withValues(alpha: 0.08),
       ),
       appBarTheme: const AppBarTheme(
         backgroundColor: AppColors.white,
@@ -69,11 +69,11 @@ class AppTheme {
         surface: AppColors.grey1,
         onSurface: AppColors.white,
         onSurfaceVariant: AppColors.grey8,
-        surfaceContainer: AppColors.white,
+        surfaceContainer: AppColors.grey2,
 
         // Utility
         outline: AppColors.grey4,
-        shadow: AppColors.grey1.withValues(alpha: 15),
+        shadow: AppColors.white.withValues(alpha: 0.06),
       ),
       appBarTheme: const AppBarTheme(
         backgroundColor: AppColors.grey1,

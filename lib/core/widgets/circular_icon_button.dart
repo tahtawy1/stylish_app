@@ -24,8 +24,8 @@ class CircularIconButton extends StatelessWidget {
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(
           color: context.isDarkMode
-              ? AppColors.grey2.withValues(alpha: 220)
-              : AppColors.white.withValues(alpha: 235),
+              ? AppColors.grey2.withValues(alpha: 0.86)
+              : AppColors.white.withValues(alpha: 0.92),
           shape: BoxShape.circle,
           boxShadow: [
             BoxShadow(

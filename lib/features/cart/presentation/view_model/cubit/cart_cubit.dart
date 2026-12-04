@@ -309,9 +309,8 @@ class CartCubit extends Cubit<CartState> {
   }
 
   Future<void> syncLocalCart() async {
-    final result = await getCartItemsUseCase();
-
-    result.fold(
+    final localCart = await getCartItemsUseCase();
+    localCart.fold(
       (failure) {
         emit(
           state.copyWith(
@@ -320,12 +319,15 @@ class CartCubit extends Cubit<CartState> {
           ),
         );
       },
-      (localCartItems) {
+      (localCartItems) async {
         if (localCartItems.isNotEmpty) {
           for (final localItem in localCartItems) {
-            addToCart(cartItem: localItem.item, product: localItem.product);
+            await addToCart(
+              cartItem: localItem.item,
+              product: localItem.product,
+            );
           }
-          clearLocalCartUseCase.call();
+          await clearLocalCartUseCase.call();
         }
       },
     );
