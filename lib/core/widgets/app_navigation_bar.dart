@@ -18,10 +18,10 @@ class AppNavigationBar extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 16),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(32),
-        color: Theme.of(context).colorScheme.surfaceContainer,
+        color: Theme.of(context).colorScheme.primaryContainer,
         boxShadow: [
           BoxShadow(
-            color: context.colors.shadow.withValues(alpha: 0.5),
+            color: context.colors.shadow.withValues(alpha: 0.25),
             offset: const Offset(0, -15),
             blurRadius: 25,
           ),

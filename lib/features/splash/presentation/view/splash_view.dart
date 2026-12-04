@@ -59,7 +59,7 @@ class _SplashViewState extends State<SplashView>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: context.colors.surfaceContainer,
+      backgroundColor: context.colors.primary,
       body: Stack(
         alignment: Alignment.center,
         children: [
